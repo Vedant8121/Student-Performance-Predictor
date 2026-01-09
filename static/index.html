@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Predictor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Performance Predictor</h1>
+        <p>Enter your details to predict your score.</p>
+        
+        <form id="predictionForm">
+            <label>Hours Studied:</label>
+            <input type="number" id="hours" step="0.1" required placeholder="e.g. 5.5">
+
+            <label>Previous Scores (%):</label>
+            <input type="number" id="scores" step="1" required placeholder="e.g. 85">
+
+            <button type="submit">Predict Score</button>
+        </form>
+
+        <div id="result" class="hidden">
+            <h2>Predicted Index: <span id="scoreValue">--</span></h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
